@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "tidalflow"
+version = "0.1.0"
+displayName = "Tidal Flow"
+description = '''
+Server-authoritative 3D water simulation with waves, floods and tsunamis. Everything is synchronized to all players in multiplayer.
+'''
+
+[[dependencies.tidalflow]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tidalflow]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
